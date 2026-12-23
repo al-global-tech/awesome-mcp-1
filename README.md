@@ -357,6 +357,8 @@ Table of Contents:
 - [zcaceres/markdownify-mcp](https://github.com/zcaceres/markdownify-mcp) (3015 TypeScript) - Markdownify MCP Server is an MCP server that converts various file types and web content into Markdown format, enabling easy content sharing and management within the MCP ecosystem.
 - [ZubeidHendricks/youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server) (630 TypeScript) - YouTube MCP Server is an MCP server implementation that enables AI language models to interact with YouTube content for video, channel, and playlist management through a standardized interface.
 
+- [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) (1 Python) - MCP server and skill over a market of paid image, video, music and speech models. A quote call returns the hard maximum cost of the next request and generation stays inside that ceiling, so a paid media artifact is produced without the spend running away. Hosted, prepaid, no free tier.
+
 ### Finance & Trading
 
 - [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) (1203 Python) - Alpaca MCP Server is an MCP server implementation that enables large language models to interact with Alpaca's trading API using natural language for stock, options, and crypto trading, portfolio management, and real-time market data access.
